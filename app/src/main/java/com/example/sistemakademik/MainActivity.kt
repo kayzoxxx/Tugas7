@@ -200,7 +200,7 @@ fun ProfileScreen() {
         Spacer(modifier = Modifier.height(16.dp))
 
         Text(
-            text = "Enggal Nur Muktafi",
+            text = "Enggal Nur Muktafiz",
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold
         )
